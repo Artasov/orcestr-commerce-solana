@@ -2,6 +2,11 @@
 
 All notable changes to Orcestr Commerce Solana are documented in this file.
 
+## Frontend UI 0.3.3
+
+- Support Orcestr UI 1.x while preserving the existing 0.7 and 0.8 peer ranges.
+- Build and test the frontend workspace with UI 1.0.0.
+
 ## Frontend React 0.2.2 - 2026-10-17
 
 - Compare immutable settlement and quote fields by value instead of JSON property order, preserving a live QR when equivalent snapshots have different key ordering.
